@@ -1,3 +1,5 @@
+package Modelo;
+
 public class Vinilo {
     private String album;
     private String artista;
